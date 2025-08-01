@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
 import '../../../../core/constants/app_constants.dart';
-import '../../../../core/constants/app_styles.dart';
+import '../../../../core/widgets/about_app_widget.dart';
 import '../controllers/home_controller.dart';
 
 class AppDrawer extends StatelessWidget {
@@ -130,18 +130,23 @@ class AppDrawer extends StatelessWidget {
                 ),
               ),
             ),
-            child: Row(
+            child: Column(
               children: [
-                Icon(
-                  Icons.info_outline,
-                  size: AppDimensions.smallIcon,
-                  color: Get.theme.colorScheme.onSurfaceVariant,
-                ),
-                const SizedBox(width: AppConstants.smallSpacing),
-                Text(
-                  'Version ${AppConstants.appVersion}',
-                  style: Get.textTheme.bodySmall?.copyWith(
-                    color: Get.theme.colorScheme.onSurfaceVariant,
+                SizedBox(
+                  width: double.infinity,
+                  child: OutlinedButton.icon(
+                    onPressed: () {
+                      Get.back();
+                      showAboutAppDialog(Get.context!);
+                    },
+                    icon: const Icon(Icons.info_outline),
+                    label: const Text('Tentang Aplikasi'),
+                    style: OutlinedButton.styleFrom(
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: AppConstants.mediumSpacing,
+                        vertical: AppConstants.smallSpacing,
+                      ),
+                    ),
                   ),
                 ),
               ],
