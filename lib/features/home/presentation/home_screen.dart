@@ -42,21 +42,26 @@ class HomeScreen extends StatelessWidget {
                       styleSheet: MarkdownStyleSheet(
                         p: TextStyle(
                           fontSize: controller.markdownFontSize.value,
+                          fontFamily: 'Amiri',
                         ),
                         h1: TextStyle(
                           fontSize: controller.markdownFontSize.value + 10,
                           fontWeight: FontWeight.bold,
+                          fontFamily: 'Amiri',
                         ),
                         h2: TextStyle(
                           fontSize: controller.markdownFontSize.value + 6,
                           fontWeight: FontWeight.bold,
+                          fontFamily: 'Amiri',
                         ),
                         h3: TextStyle(
                           fontSize: controller.markdownFontSize.value + 2,
                           fontWeight: FontWeight.bold,
+                          fontFamily: 'Amiri',
                         ),
                         tableBody: TextStyle(
                           fontSize: controller.markdownFontSize.value,
+                          fontFamily: 'Amiri',
                         ),
                         code: TextStyle(
                           fontSize: controller.markdownFontSize.value,
