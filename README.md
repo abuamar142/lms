@@ -6,78 +6,40 @@
 [![Dart](https://img.shields.io/badge/Dart-2.17+-0175C2?style=flat-square&logo=dart)](https://dart.dev)
 [![GetX](https://img.shields.io/badge/GetX-4.6+-8B1538?style=flat-square)](https://pub.dev/packages/get)
 
-**Aplikasi pembelajaran dengan Flutter, Clean Architecture & GetX**
+**Aplikasi LMS pengganti LKS untuk mata pelajaran Bahasa Arab kelas 7**
+
+_Dikembangkan dengan Flutter & GetX untuk pengalaman belajar yang modern_
 
 </div>
 
 ---
 
-## 🎯 Tentang
+## 📖 Tentang Aplikasi
 
-LMS adalah aplikasi pembelajaran yang dibangun dengan prinsip **Clean Architecture** untuk memastikan kode yang terstruktur, mudah dipelihara, dan dapat diuji. Aplikasi ini menggunakan **GetX** untuk state management yang efisien dan performa optimal.
+LMS adalah aplikasi pembelajaran yang menggantikan LKS (Lembar Kerja Siswa) tradisional untuk mata
+pelajaran **Bahasa Arab kelas 7**. Aplikasi ini dikembangkan untuk memberikan pengalaman belajar
+yang lebih interaktif dan mudah diakses.
+
+**Guru Pengampu:** Moch, Fikri Jauhar Maulana S.Ag., M.Pd.I  
+**NIP:** 1234567890
 
 ## ✨ Fitur Utama
 
-- 🏗️ **Clean Architecture** - Pemisahan yang jelas antara presentation, domain, dan data layer
-- 🚀 **GetX State Management** - Performa optimal dengan sintaks yang sederhana
-- 📱 **Responsive Design** - Mendukung berbagai ukuran layar
-- 🎨 **Material Design 3** - Antarmuka modern dengan theme dinamis
-- 📖 **Markdown Viewer** - Pembaca file markdown dengan styling yang indah
-- 💾 **Local Storage** - Menyimpan pengaturan dan riwayat materi
-- 🔤 **Font Customization** - Pilihan font dan ukuran yang dapat disesuaikan
-- 🌙 **Dark/Light Mode** - Mode gelap dan terang
-- 📂 **File Picker** - Mudah memilih file markdown dari storage
-- 📋 **Recent Materials** - Akses cepat ke materi yang baru dibuka
+- 📖 **Viewer Materi** - Baca materi pembelajaran dalam format Markdown
+- 🎨 **Pengaturan Font** - Sesuaikan ukuran dan jenis font untuk kenyamanan
+- 📂 **File Picker** - Buka file materi dari penyimpanan perangkat
+- 📋 **Riwayat Materi** - Akses cepat ke materi yang baru dibuka
+- 🌟 **UI Modern** - Antarmuka yang ramah mata dengan tema hangat
+- 💾 **Penyimpanan Lokal** - Simpan pengaturan dan riwayat otomatis
 
-## 📂 Struktur Proyek Clean Architecture
-
-```
-lib/
-├── core/                     # Komponen inti aplikasi
-│   ├── constants/            # Konstanta aplikasi
-│   │   ├── app_constants.dart
-│   │   └── app_styles.dart
-│   ├── helpers/              # Helper functions
-│   │   ├── storage_helper.dart
-│   │   └── file_helper.dart
-│   ├── themes/               # Tema aplikasi
-│   │   └── app_theme.dart
-│   └── utils/                # Utilitas umum
-│       └── validation_helper.dart
-│
-└── features/                 # Fitur-fitur aplikasi (Clean Architecture)
-    ├── material/             # Feature: Material Management
-    │   ├── data/             # Data Layer
-    │   │   ├── datasources/
-    │   │   ├── models/
-    │   │   └── repositories/
-    │   └── domain/           # Domain Layer
-    │       ├── entities/
-    │       ├── repositories/
-    │       └── usecases/
-    │
-    ├── home/                 # Feature: Home
-    │   └── presentation/     # Presentation Layer
-    │       ├── bindings/     # Dependency Injection
-    │       ├── controllers/  # GetX Controllers
-    │       ├── pages/        # UI Pages
-    │       └── widgets/      # Reusable Widgets
-    │
-    └── settings/             # Feature: Settings
-        └── domain/
-            ├── entities/
-            └── repositories/
-```
-
-## 🚀 Quick Start
+## 🚀 Instalasi & Menjalankan
 
 ### Prasyarat
 
-- Flutter SDK (versi 3.0 atau lebih baru)
-- Dart SDK (versi 2.17 atau lebih baru)
-- Android Studio / VS Code dengan Flutter plugin
+- Flutter SDK 3.0+
+- Android Studio atau VS Code
 
-### Instalasi
+### Langkah Instalasi
 
 ```bash
 # Clone repository
@@ -90,77 +52,38 @@ flutter pub get
 # Jalankan aplikasi
 flutter run
 
-# Build APK untuk release (ukuran optimal)
-flutter build apk --release --split-per-abi
+# Build APK
+flutter build apk --release
 ```
 
-## 📦 Dependencies
+## �️ Teknologi yang Digunakan
 
-| Package | Fungsi | Versi |
-|---------|--------|-------|
-| [get](https://pub.dev/packages/get) | State management & navigasi | ^4.7.2 |
-| [flutter_markdown](https://pub.dev/packages/flutter_markdown) | Markdown viewer | ^0.7.7+1 |
-| [file_picker](https://pub.dev/packages/file_picker) | File selection | ^10.2.0 |
-| [shared_preferences](https://pub.dev/packages/shared_preferences) | Local storage | ^2.3.5 |
-| [dio](https://pub.dev/packages/dio) | HTTP client | ^5.7.0 |
-| [equatable](https://pub.dev/packages/equatable) | Value equality | ^2.0.7 |
+- **Flutter** - Framework UI cross-platform
+- **GetX** - State management & dependency injection
+- **Dart** - Bahasa pemrograman
+- **Markdown** - Format materi pembelajaran
+- **Material Design 3** - Design system modern
 
-## 🎨 Optimasi Ukuran Aplikasi
+## 📱 Screenshot
 
-Aplikasi ini telah dioptimasi untuk ukuran yang minimal:
+_Coming soon..._
 
-### Pengaturan Build
-- **Code Shrinking**: Menghapus kode yang tidak digunakan
-- **Resource Shrinking**: Menghapus resource yang tidak digunakan  
-- **ProGuard**: Obfuscation dan optimasi
-- **ABI Splitting**: APK terpisah per arsitektur untuk mengurangi ukuran download
+## � Kontribusi
 
-### Best Practices yang Diterapkan
-- Lazy loading dengan GetX bindings
-- Asset optimization (hanya load font yang diperlukan)
-- Efficient state management
-- Minimal dependencies
-- Tree-shaking untuk menghilangkan dead code
-
-### Ukuran APK yang Dihasilkan
-- **ARM64**: ~15-20 MB
-- **ARMv7**: ~12-18 MB  
-- **x86_64**: ~18-25 MB
-
-## 🧪 Testing
-
-```bash
-# Jalankan unit tests
-flutter test
-
-# Analyze kode
-flutter analyze
-
-# Check dependencies yang outdated
-flutter pub outdated
-```
-
-## 🤝 Kontribusi
+Kontribusi sangat diterima! Silakan:
 
 1. Fork repository ini
-2. Buat branch fitur baru (`git checkout -b fitur/AmazingFeature`)
-3. Commit perubahan Anda (`git commit -m 'Menambahkan fitur amazing'`)
-4. Push ke branch (`git push origin fitur/AmazingFeature`)
+2. Buat branch baru (`git checkout -b fitur-baru`)
+3. Commit perubahan (`git commit -m 'Tambah fitur baru'`)
+4. Push ke branch (`git push origin fitur-baru`)
 5. Buat Pull Request
-
-### Code Style
-Proyek ini menggunakan strict linting rules. Pastikan untuk:
-- Menggunakan `const` constructors ketika memungkinkan
-- Mengikuti naming conventions Dart
-- Menambahkan trailing commas
-- Menulis dokumentasi untuk public APIs
-
-## 📄 Lisensi
-
-MIT License - lihat file [LICENSE](LICENSE)
 
 ---
 
 <div align="center">
-<sub>Dibuat dengan ❤️ dan ☕ oleh <a href="https://github.com/abuamar">Abu Amar</a></sub>
+
+**Dibuat dengan ❤️ untuk pendidikan yang lebih baik**
+
+_© 2025 - Aplikasi LMS Bahasa Arab_
+
 </div>
