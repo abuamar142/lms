@@ -8,7 +8,7 @@
 -dontwarn com.get.**
 
 # Keep your app's classes
--keep class com.example.lms.** { *; }
+-keep class com.abuamar.lms.** { *; }
 
 # Keep markdown parser classes  
 -keep class io.github.johannesmp.** { *; }
