@@ -5,12 +5,12 @@ import 'package:get/get.dart';
 class HomeController extends GetxController {
   var mdFilePath = ''.obs;
   var mdContent = ''.obs;
-  var markdownFontSize = 16.0.obs;
+  var markdownFontSize = 12.0.obs;
   var counter = 0.obs;
   var showFontSettings = false.obs;
 
-  var selectedFont = 'Roboto'.obs;
-  final fontOptions = ['Amiri', 'Roboto'];
+  var selectedFont = 'System'.obs;
+  final fontOptions = ['System', 'Amiri'];
 
   Future<void> openMarkdownFile(String path) async {
     final file = File(path);

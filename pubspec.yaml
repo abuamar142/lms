@@ -1,5 +1,5 @@
 name: lms
-description: "A new Flutter project."
+description: "A Flutter LMS app with clean architecture, GetX state management, and markdown material viewer."
 
 publish_to: 'none' 
 
