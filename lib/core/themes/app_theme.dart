@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 
 class AppTheme {
-  // Warm Color Palette - Eye-friendly colors
   static const Color _primaryBlue = Color(0xFF2196F3); // Material Blue
   static const Color _secondaryBlue = Color(0xFF1976D2); // Darker Blue
 
@@ -22,13 +21,11 @@ class AppTheme {
       brightness: Brightness.light,
       surface: _warmWhite,
       onSurface: _textDark,
-      background: _creamBackground,
-      onBackground: _textDark,
       primaryContainer: _lightOrange,
       onPrimaryContainer: _textDark,
       secondaryContainer: _softOrange,
       onSecondaryContainer: _textDark,
-      surfaceVariant: _softOrange,
+      surfaceContainerHighest: _softOrange,
       onSurfaceVariant: _textMedium,
       outline: _borderColor,
     );
@@ -58,7 +55,7 @@ class AppTheme {
       cardTheme: CardThemeData(
         color: _warmWhite,
         elevation: 2,
-        shadowColor: Colors.black.withOpacity(0.1),
+        shadowColor: Colors.black.withValues(alpha: 0.1),
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
       ),
 
@@ -157,8 +154,4 @@ class AppTheme {
       ),
     );
   }
-
-  // Deprecated - keeping for backward compatibility
-  static ThemeData get lightTheme => warmTheme;
-  static ThemeData get darkTheme => warmTheme;
 }
