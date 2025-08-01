@@ -31,9 +31,22 @@ android {
     }
 
     buildTypes {
+        debug {
+            // Debug configuration - no optimization for faster builds
+            signingConfig = signingConfigs.getByName("debug")
+        }
         release {
-            // TODO: Add your own signing config for the release build.
-            // Signing with the debug keys for now, so `flutter run --release` works.
+            // Enables code shrinking, obfuscation, and optimization
+            isMinifyEnabled = true
+            isShrinkResources = true
+            
+            // ProGuard files for optimization
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro"
+            )
+            
+            // Signing with debug keys for now
             signingConfig = signingConfigs.getByName("debug")
         }
     }
