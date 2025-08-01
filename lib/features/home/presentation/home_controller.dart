@@ -7,6 +7,10 @@ class HomeController extends GetxController {
   var mdContent = ''.obs;
   var markdownFontSize = 16.0.obs;
   var counter = 0.obs;
+  var showFontSettings = false.obs;
+
+  var selectedFont = 'Roboto'.obs;
+  final fontOptions = ['Amiri', 'Roboto'];
 
   Future<void> openMarkdownFile(String path) async {
     final file = File(path);
@@ -17,14 +21,14 @@ class HomeController extends GetxController {
   }
 
   void increaseFontSize() {
-    if (markdownFontSize.value < 40) {
-      markdownFontSize.value += 2;
+    if (markdownFontSize.value < 32) {
+      markdownFontSize.value += 1;
     }
   }
 
   void decreaseFontSize() {
     if (markdownFontSize.value > 8) {
-      markdownFontSize.value -= 2;
+      markdownFontSize.value -= 1;
     }
   }
 
